@@ -1,7 +1,1 @@
-# 
-just for my love 
-.
-.
-.
-.
-.
+
